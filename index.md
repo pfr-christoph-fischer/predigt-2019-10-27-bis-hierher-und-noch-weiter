@@ -10,7 +10,7 @@ summary: "Was tun, wenn das Leben mich in eine Sackgasse gebracht hat -- bis hie
 source: pfarrplaner
 source_id: "97@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"Bis hierher und noch weiter\"."
-audio: audio.mp3
+audio: bis-hierher-und-noch-weiter.mp3
 audio_duration: "20:02"
 legacy_id: 97
 events:
